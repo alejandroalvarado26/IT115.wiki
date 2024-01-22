@@ -12,4 +12,4 @@ As the most widely used operating system, Microsoft Windows is professionally cr
 Primarily found on Chromebooks and similar devices, the Chrome operating system is a minimalist platform designed for devices reliant on cloud and internet processing power. It imposes limitations on downloads, but this streamlined approach allows smaller and less powerful devices to function effectively as computers.
 
 
-Written by Nathenial Poole
+Written by Nathenial. P
